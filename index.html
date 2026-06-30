@@ -9,8 +9,12 @@
 <script type="module" src="/src/main.js"></script>
 </head>
 <body class="bg-surface-dim text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- Demo Banner -->
+<div class="fixed top-0 w-full z-[60] bg-on-surface text-inverse-on-surface text-center text-xs sm:text-sm py-1.5 px-4 font-semibold">
+                Sitio de demostración — los datos de contacto (WhatsApp, teléfono, email) son ficticios y solo ilustran el diseño.
+            </div>
 <!-- TopAppBar -->
-<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm font-label-md text-label-md">
+<header class="fixed top-8 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm font-label-md text-label-md">
 <div class="flex justify-between items-center px-gutter py-4 max-w-container-max-width mx-auto">
 <a class="font-headline-sm text-headline-sm font-bold text-primary hover:opacity-80 transition-opacity" href="#">
                 DentalCare PY
@@ -22,9 +26,9 @@
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="#resenas">Reseñas</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors" href="#contacto">Contacto</a>
 </nav>
-<a class="hidden md:flex items-center gap-2 bg-[#2DD4BF] text-on-primary px-6 py-3 rounded-full font-semibold hover:opacity-90 scale-95 transition-transform duration-150 shadow-md" href="https://wa.me/123456789" target="_blank">
+<a class="hidden md:flex items-center gap-2 bg-[#2DD4BF] text-on-primary px-6 py-3 rounded-full font-semibold hover:opacity-90 scale-95 transition-transform duration-150 shadow-md" href="https://wa.me/595900000000" target="_blank">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
-                Escribinos por WhatsApp
+                Escribinos por WhatsApp (demo)
             </a>
 <button class="md:hidden text-primary p-2 hover:opacity-80 transition-opacity">
 <span class="material-symbols-outlined">menu</span>
@@ -32,7 +36,7 @@
 </div>
 </header>
 <!-- Hero Section -->
-<section class="pt-32 pb-section-padding-mobile md:pb-section-padding-desktop px-gutter relative flex items-center min-h-[921px] bg-gradient-to-br from-surface-dim to-surface-variant">
+<section class="pt-40 pb-section-padding-mobile md:pb-section-padding-desktop px-gutter relative flex items-center min-h-[921px] bg-gradient-to-br from-surface-dim to-surface-variant">
 <div class="absolute inset-0 z-0 overflow-hidden">
 <div class="bg-cover bg-center w-full h-full opacity-40 mix-blend-multiply" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3cnugngyT3yOyS3Stkp72ywUsTAAUbptUXHKh6NmLp2C4YFn1oCHiGdpNzSGvgxZeUBoq5GBqAHXZPvxOBWk0xoEF2MF34bfRxLTVv9wtwKj8DqMJNLZ2sEEexaqsdwSDreAsMDXz7quOuKsPzv1An9jippwaSq2k3-nlM7w6x5OWJ_WGyzbIfF_a9FbbC9c1qD-ElcMFuDO2GfgEtml4i4RAmXR5godMZCUYmkame_8hyb-L4q6NdESjLGW8_o4BCB7qjGw0PX4')"></div>
 <div class="absolute inset-0 bg-gradient-to-r from-surface-dim/90 via-surface-dim/70 to-transparent"></div>
@@ -60,7 +64,7 @@
                     Turnos rápidos, sin listas de espera largas, atención el mismo día por WhatsApp. En DentalCare PY, priorizamos tu comodidad y salud dental con un enfoque cálido y profesional.
                 </p>
 <div class="flex flex-col sm:flex-row gap-4 mt-4">
-<a class="bg-[#2DD4BF] text-on-primary px-8 py-4 rounded-full font-semibold flex items-center justify-center gap-2 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-[#2DD4BF]/30" href="https://wa.me/123456789" target="_blank">
+<a class="bg-[#2DD4BF] text-on-primary px-8 py-4 rounded-full font-semibold flex items-center justify-center gap-2 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-[#2DD4BF]/30" href="https://wa.me/595900000000" target="_blank">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
                         Escribinos por WhatsApp
                     </a>
@@ -132,6 +136,61 @@
 <h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Blanqueamiento</h3>
 <p class="text-on-surface-variant text-sm mb-4">Sonrisas más blancas y brillantes de forma segura.</p>
 </div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop px-gutter bg-surface-variant" id="precios">
+<div class="max-w-container-max-width mx-auto">
+<div class="text-center mb-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 bg-surface-container-lowest/80 backdrop-blur-sm inline-block px-6 py-2 rounded-full shadow-sm">Precios Transparentes</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mt-4">Creemos que conocer el costo de tu tratamiento de entrada es parte de una atención sin sorpresas. Estos son nuestros valores de referencia.</p>
+</div>
+<p class="text-center text-sm text-on-surface-variant/80 mb-12">*Precios en guaraníes (Gs.), a modo de ejemplo para esta demo — los valores reales se confirman en la evaluación inicial.</p>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant/30 hover:shadow-lg transition-shadow flex flex-col">
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">clean_hands</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Limpieza Profunda</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Profilaxis y eliminación de sarro, encías saludables.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 150.000</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant/30 hover:shadow-lg transition-shadow flex flex-col">
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">healing</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Resina / Empaste</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Restauración estética en composite por pieza dental.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 250.000</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant/30 hover:shadow-lg transition-shadow flex flex-col">
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">flare</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Blanqueamiento</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Sesión profesional en consultorio con luz LED.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 600.000</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border-2 border-primary/40 hover:shadow-lg transition-shadow flex flex-col relative">
+<span class="absolute -top-3 right-6 bg-[#2DD4BF] text-on-primary text-xs font-bold px-3 py-1 rounded-full shadow-sm">Más elegido</span>
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">sentiment_satisfied</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Ortodoncia</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Tratamiento completo con brackets metálicos, cuota mensual.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 350.000/mes</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant/30 hover:shadow-lg transition-shadow flex flex-col">
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">biotech</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Implante Dental</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Implante + corona, incluye planificación con escáner 3D.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 3.500.000</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant/30 hover:shadow-lg transition-shadow flex flex-col">
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">favorite</span>
+<h3 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Extracción Simple</h3>
+<p class="text-on-surface-variant text-sm mb-4 flex-1">Extracción de pieza dental con anestesia local.</p>
+<p class="font-headline-md text-headline-md text-primary">Desde Gs. 200.000</p>
+</div>
+</div>
+<div class="text-center mt-10">
+<a class="inline-flex items-center gap-2 bg-[#2DD4BF] text-on-primary px-8 py-4 rounded-full font-semibold hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-[#2DD4BF]/30" href="https://wa.me/595900000000" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                    Consultar precio de mi tratamiento (demo)
+                </a>
 </div>
 </div>
 </section>
@@ -289,8 +348,8 @@
 <span class="material-symbols-outlined">phone</span>
 </div>
 <div>
-<h4 class="font-bold text-on-surface text-lg">Contacto</h4>
-<p class="text-on-surface-variant">+595 981 123 456<br/>info@dentalcarepy.com</p>
+<h4 class="font-bold text-on-surface text-lg">Contacto <span class="text-xs font-semibold text-primary bg-primary-container/20 px-2 py-0.5 rounded-full align-middle">demo</span></h4>
+<p class="text-on-surface-variant">+595 9XX XXX XXX (número de ejemplo)<br/>demo@tuclinica.com.py (correo de ejemplo)</p>
 </div>
 </div>
 </div>
@@ -321,7 +380,7 @@
 </div>
 </footer>
 <!-- Floating WhatsApp Button -->
-<a class="fixed bottom-6 right-6 z-50 bg-[#2DD4BF] text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 whatsapp-pulse flex items-center justify-center" href="https://wa.me/123456789" target="_blank">
+<a class="fixed bottom-6 right-6 z-50 bg-[#2DD4BF] text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform duration-300 whatsapp-pulse flex items-center justify-center" href="https://wa.me/595900000000" target="_blank">
 <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">chat</span>
 </a>
 </body>
